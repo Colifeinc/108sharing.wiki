@@ -2,7 +2,7 @@
 
 BULB社員むけに手っ取り早く外部サービスつかえるようにAPI Keyを展開する
 
-[Readme](https://github.com/bulbinc/108sharing#環境変数)にあるように、
+[Readme](https://github.com/bulbinc/108sharing#%E7%92%B0%E5%A2%83%E5%A4%89%E6%95%B0---setup-environment-variables)にあるように、
 
 `$ cp .env.sample .env`
 
