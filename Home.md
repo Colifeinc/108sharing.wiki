@@ -7,6 +7,6 @@
 - [[Environment variables setup|Front-End-stack]]
 - [Develop with Makefile](https://github.com/bulbinc/108sharing/blob/master/Makefile)
 - [[Email system|Sendgrid-or-AWS-SES]]
-- [[Strype|Stripe]]
+- [[Stripe|Stripe]]
 
 
